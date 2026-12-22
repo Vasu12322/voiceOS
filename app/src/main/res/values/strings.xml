@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VoiceOS</string>
+    <string name="accessibility_service_description">Allows VoiceOS to perform user-requested hands-free actions such as scrolling, going back/home, tapping on-screen buttons by voice, and reading visible screen text aloud. Passwords are never read.</string>
+</resources>
